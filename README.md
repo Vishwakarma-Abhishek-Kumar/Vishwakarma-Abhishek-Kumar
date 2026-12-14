@@ -1,246 +1,85 @@
-&#x20;\<div align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&height=10&color=0:FFE3B0,50:F7A25E,100:E0694A" alt="" width="100%"/>
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090014,30:1c1040,70:4c1d95,100:7c3aed&height=230&section=header&text=Abhishek%20Kumar&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Engineer%20%7C%20Creative%20Developer%20%7C%20AI%20Explorer&descAlignY=58&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:090014,30:1c1040,70:4c1d95,100:7c3aed\&height=230\&section=header\&text=Abhishek%20Kumar\&fontSize=48\&fontColor=ffffff\&fontAlignY=38\&desc=Frontend%20Engineer%20%7C%20Creative%20Developer%20%7C%20AI%20Explorer\&descAlignY=58\&descSize=16)" width="100%" alt="Abhishek Kumar - Frontend Developer"/>
+<div align="center">
 
-\<br/>
+# अभिषेक कुमार विश्वकर्मा
 
-\<a href="[https://console-log-abhishek.netlify.app/](https://console-log-abhishek.netlify.app/)">
-\<img src="[https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/>
-\</a>
-\<a href="[https://www.linkedin.com/in/abhishek-kumar-vishwakarma-586b67143/](https://www.linkedin.com/in/abhishek-kumar-vishwakarma-586b67143/)">
-\<img src="[https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-\</a>
-\<a href="[https://github.com/Vishwakarma-Abhishek-Kumar](https://github.com/Vishwakarma-Abhishek-Kumar)">
-\<img src="[https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
-\</a>
+**Abhishek Kumar Vishwakarma** &nbsp;·&nbsp; 06:40 → 23:50
 
-\<br/>\<br/>
+**Frontend engineer** · React · Next.js · TypeScript<br/>
+3+ years · ePost for Swiss Post · Employee of the Quarter, twice
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+experiences%2C+not+just+websites.;Turning+ideas+into+interactive+realities.;Exploring+the+intersection+of+Frontend+%26+AI.;Always+learning.+Always+creating](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=18\&duration=3000\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=650\&lines=Building+experiences%2C+not+just+websites.;Turning+ideas+into+interactive+realities.;Exploring+the+intersection+of+Frontend+%26+AI.;Always+learning.+Always+creating)." alt="Typing introduction"/>
+[Portfolio](https://console-log-abhishek.netlify.app/) &nbsp;·&nbsp; [LinkedIn](https://www.linkedin.com/in/abhishek-kumar-vishwakarma-586b67143/)
 
-\</div>
+<br/>
 
----
+सुबह चाय में घुलती है<br/>
+दोपहर कोड में ढलती है<br/>
+शाम सड़क पे खुलती है<br/>
+रात क़लम से निकलती है
 
-## ✦ About Me
+<sub><i>Morning dissolves into chai. Afternoon takes shape in code.<br/>Evening opens onto the road. Night spills out of the pen.</i></sub>
 
-Hey there! I'm **Abhishek Kumar Vishwakarma** — a Frontend Developer, creative thinker, and technology enthusiast from India.
+</div>
 
-I believe great digital experiences happen when engineering meets creativity.
+<br/>
 
-With **2+ years of professional experience**, I specialize in building modern, responsive, and interactive web applications using React.js and Next.js.
+<img src="https://img.shields.io/badge/06%3A40-chai-F2C14E?style=for-the-badge&labelColor=1F1A17" alt="06:40 · chai"/>
 
-I enjoy transforming complex ideas into intuitive interfaces, experimenting with creative animations, exploring immersive 3D experiences, and discovering how Artificial Intelligence can redefine the future of web development.
+### The kettle goes first
 
-Beyond writing code, I'm someone who finds inspiration in words, music, journeys, and everyday experiences.
+Adrak, a little too much sugar, window open. Nothing gets built before this, and most of my ideas turn up somewhere between the first sip and the last. Lately they're about how AI can make interfaces feel more human.
 
-- ⚡ Building modern web applications with React.js & Next.js.
-- 🎨 Exploring creative UI/UX, animations, and interactive experiences.
-- 🤖 Exploring AI-powered applications and intelligent interfaces.
-- 🚀 Passionate about clean code, performance, and user experience.
-- 🌱 Continuously learning, experimenting, and evolving.
-- ☕ Tea enthusiast, writer by heart, and motorcycle lover.
+<br/>
 
-\<div align="center">
+<img src="https://img.shields.io/badge/13%3A00-code-E07A3F?style=for-the-badge&labelColor=1F1A17" alt="13:00 · code"/>
 
-**"Code is my language. Creativity is my expression."**
+### Then the work
 
-\</div>
+I build for the web with React, Next.js and TypeScript, and I care most about the parts people feel but rarely notice: how fast a page loads, how a button answers back, how a screen reads at a glance.
 
----
+<img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,redux,materialui,bootstrap&perline=10" alt="React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind, Redux, Material UI, Bootstrap"/><br/>
+<img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,gcp,cloudflare,python&perline=10" alt="Git, GitHub, Docker, Postman, VS Code, Google Cloud, Cloudflare, Python"/>
 
-## ◈ What I Do
+| Project | Story | Status |
+|---|---|---|
+| **ePost** · Swiss Post | Digital and physical mail, brought together. Next.js flows for bulk communication, identity verification and compliance. | Shipped |
+| **Dhun** | Choose your vibe. An experiment in expressive UI, built with React 19 and TanStack Start on Cloudflare Workers. | [Live →](https://dhun.dhun-vibe.workers.dev/) |
+| **Drinkit** | Quick commerce, drinks only. Product discovery and a focused shopping flow. | Concept |
 
-\<table>
-\<tr>
-\<td width="50%" valign="top">
+**Next stretch:** AI-powered frontend. Interfaces that think a little, Three.js experiments, and React that holds up at scale.
 
-### ⚛️ Frontend Engineering
+<br/>
 
-- React.js & Next.js applications
-- JavaScript & TypeScript
-- Responsive web development
-- Reusable component architecture
-- State management
-- Performance optimization
-- API integration
+<img src="https://img.shields.io/badge/18%3A20-road-9C3D54?style=for-the-badge&labelColor=1F1A17" alt="18:20 · road"/>
 
-\</td>
-\<td width="50%" valign="top">
+### Then the road
 
-### ✨ Creative Development
+Laptop shut, helmet on, no particular destination. A few hours of changing scenery untangles more than any debugger, and some of my best fixes have turned up at about 60 km/h, nowhere near a keyboard.
 
-- Interactive web experiences
-- Modern UI/UX implementation
-- Smooth animations & transitions
-- 3D web experimentation
-- Immersive storytelling
-- AI-powered frontend experiences
-- Creative landing pages
+<br/>
 
-\</td>
-\</tr>
-\</table>
+<img src="https://img.shields.io/badge/23%3A50-words-2E2A4F?style=for-the-badge&labelColor=1F1A17" alt="23:50 · words"/>
 
----
+### Whatever's left, I write
 
-## ⌘ Tech Stack & Tools
+Poems, half-thoughts, letters to no one in particular. The house goes quiet, the chai goes cold, and the words finally show up.
 
-### Frontend Development
+> *Daylight gets the commits.*<br/>
+> *Dusk gets the miles.*<br/>
+> *Midnight gets whatever's left,*<br/>
+> *and the page never asks for a review.*
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css](https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css)" alt="Frontend technologies"/>
-\</p>
+<br/>
 
-### Styling & UI Libraries
+<div align="center">
 
-\<p> \<img src="[https://skillicons.dev/icons?i=tailwind,bootstrap,materialui](https://skillicons.dev/icons?i=tailwind,bootstrap,materialui)" alt="Styling technologies"/> \</p>
+Building something interesting, or just want to talk frontend, AI, writing or bikes?
 
-### State Management
+**[Say hello on LinkedIn](https://www.linkedin.com/in/abhishek-kumar-vishwakarma-586b67143/)** &nbsp;·&nbsp; **[See what I've built](https://console-log-abhishek.netlify.app/)**
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=redux](https://skillicons.dev/icons?i=redux)" alt="Redux"/>
-\</p>
+<sub>The chai's on me. See you at 06:40.</sub>
 
-### Development Tools
+</div>
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,docker,postman,vscode](https://skillicons.dev/icons?i=git,github,docker,postman,vscode)" alt="Development tools"/>
-\</p>
-
-### Cloud & Programming
-
-\<p>
-\<img src="[https://skillicons.dev/icons?i=gcp,cloudflare,python](https://skillicons.dev/icons?i=gcp,cloudflare,python)" alt="Cloud and programming"/>
-\</p>
-
----
-
-## 🚀 Featured Projects
-
-### 01. ePost — Swiss Post
-
-**Secure Digital & Physical Mail Communication Platform**
-
-Contributed to a production-level communication platform designed to bring digital and physical mail workflows together.
-
-- Developed frontend experiences using Next.js.
-- Worked on bulk communication workflows.
-- Contributed to identity verification and compliance-related experiences.
-- Collaborated on features for an enterprise platform.
-
-### 02. Dhun — Choose Your Vibe
-
-**A Creative Music & Vibe-Based Web Experience**
-
-A personal project exploring creative web development and immersive digital experiences.
-
-- Built using React 19 and TanStack Start.
-- Explored modern routing and application architecture.
-- Deployed using Cloudflare Workers.
-- Focused on a distinctive user experience.
-
-[Explore Dhun](https://dhun.dhun-vibe.workers.dev/)
-
-### 03. Drinkit — Beverage Commerce
-
-**A Beverage-First Quick Commerce Concept**
-
-An online shopping experience inspired by modern quick-commerce platforms, exclusively focused on beverages and drinks.
-
-- Beverage-focused product discovery.
-- Modern shopping interface.
-- Interactive product browsing.
-- User-friendly shopping experience.
-
-\<div align="center">
-
-\<a href="[https://console-log-abhishek.netlify.app/](https://console-log-abhishek.netlify.app/)">
-\<img src="[https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-Visit%20Projects-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-Visit%20Projects-8B5CF6?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Explore portfolio"/>
-\</a>
-
-\</div>
-
----
-
-## 🏆 Achievements & Milestones
-
-- 🥇 **Two-time Employee of the Quarter.**
-- 💻 2+ years of professional frontend development experience.
-- 🚀 Contributed to production-level web applications.
-- 🌍 Worked on an enterprise platform for Swiss Post.
-- ✨ Built and deployed personal web projects.
-
----
-
-## 🧠 Currently Exploring
-
-My next chapter is about combining frontend engineering with the possibilities of Artificial Intelligence.
-
-| Area                       | Exploring                      |
-| -------------------------- | ------------------------------ |
-| 🤖 Artificial Intelligence | AI-powered applications        |
-| ⚛️ React Ecosystem         | Advanced React & Next.js       |
-| 🎨 Creative Web            | Three.js & 3D experiences      |
-| 🏗️ Architecture           | Scalable frontend architecture |
-| ⚡ Performance              | Web performance & optimization |
-
-**My goal:** To grow into an AI-Powered Frontend Engineer who can build intelligent, beautiful, and meaningful digital products.
-
----
-
-## 📊 GitHub Analytics
-
-\<div align="center">
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Vishwakarma-Abhishek-Kumar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Vishwakarma-Abhishek-Kumar\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA\&icon_color=8B5CF6\&text_color=C9D1D9\&rank_icon=github)" alt="GitHub statistics"/>
-
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Vishwakarma-Abhishek-Kumar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=Vishwakarma-Abhishek-Kumar\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA\&text_color=C9D1D9)" alt="Most used languages"/>
-
-\<br/>\<br/>
-
-\<img width="75%" src="[https://streak-stats.demolab.com?user=Vishwakarma-Abhishek-Kumar&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA](https://streak-stats.demolab.com?user=Vishwakarma-Abhishek-Kumar\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=A78BFA\&fire=8B5CF6\&currStreakLabel=A78BFA)" alt="GitHub contribution streak"/>
-
-\</div>
-
----
-
-## ☕ Beyond The Code
-
-Because there's more to life than semicolons and components.
-
-| ✦   | Interest     | What it means to me                           |
-| --- | ------------ | --------------------------------------------- |
-| ✍️  | Writing      | Expressing thoughts through words and poetry. |
-| ☕   | Tea          | The perfect companion for creative thinking.  |
-| 🏍️ | Motorcycling | Finding freedom in roads and journeys.        |
-| 🎧  | Music        | Finding inspiration in sounds and emotions.   |
-| 🌌  | Technology   | Staying curious about what's possible.        |
-
----
-
-## 🤝 Let's Connect
-
-I'm always interested in connecting with creative developers, exploring new ideas, collaborating on interesting projects, and discussing technology.
-
-\<div align="center">
-
-\<a href="[https://console-log-abhishek.netlify.app/](https://console-log-abhishek.netlify.app/)">
-\<img src="[https://img.shields.io/badge/WEBSITE-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/WEBSITE-8B5CF6?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Website"/>
-\</a>
-\<a href="[https://www.linkedin.com/in/abhishek-kumar-vishwakarma-586b67143/](https://www.linkedin.com/in/abhishek-kumar-vishwakarma-586b67143/)">
-\<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
-\</a>
-\<a href="[https://github.com/Vishwakarma-Abhishek-Kumar](https://github.com/Vishwakarma-Abhishek-Kumar)">
-\<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
-\</a>
-
-\<br/>\<br/>
-
-### ✧ Dream. Design. Develop. Discover. ✧
-
-*Thanks for visiting my little corner of GitHub.*
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:4c1d95,100:090014&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:7c3aed,50:4c1d95,100:090014\&height=130\&section=footer)" width="100%" alt="Purple footer"/>
-
-\</div>
+<img src="https://capsule-render.vercel.app/api?type=rect&height=10&color=0:9C3D54,100:2E2A4F" alt="" width="100%"/>
