@@ -1,10 +1,10 @@
-<img src="https://capsule-render.vercel.app/api?type=rect&height=10&color=0:FFE3B0,50:F7A25E,100:E0694A" alt="" width="100%"/>
+<img src="assets/hero.svg" alt="One day in ink: sunrise and chai, a laptop, a rider on the road, the moon over an open notebook" width="100%"/>
 
 <div align="center">
 
-# अभिषेक कुमार विश्वकर्मा
+# Abhishek Kumar Vishwakarma
 
-**Abhishek Kumar Vishwakarma** &nbsp;·&nbsp; 06:40 → 23:50
+06:40 → 23:50 &nbsp;·&nbsp; chai · code · road · words
 
 **Frontend engineer** · React · Next.js · TypeScript<br/>
 3+ years · ePost for Swiss Post · Employee of the Quarter, twice
@@ -24,19 +24,25 @@
 
 <br/>
 
+<img align="right" width="170" src="assets/chai.svg" alt="A kulhad of chai, steaming"/>
+
 <img src="https://img.shields.io/badge/06%3A40-chai-F2C14E?style=for-the-badge&labelColor=1F1A17" alt="06:40 · chai"/>
 
 ### The kettle goes first
 
 Adrak, a little too much sugar, window open. Nothing gets built before this, and most of my ideas turn up somewhere between the first sip and the last. Lately they're about how AI can make interfaces feel more human.
 
-<br/>
+<br clear="right"/>
+
+<img align="right" width="170" src="assets/code.svg" alt="A laptop, code typing itself line by line"/>
 
 <img src="https://img.shields.io/badge/13%3A00-code-E07A3F?style=for-the-badge&labelColor=1F1A17" alt="13:00 · code"/>
 
 ### Then the work
 
 I build for the web with React, Next.js and TypeScript, and I care most about the parts people feel but rarely notice: how fast a page loads, how a button answers back, how a screen reads at a glance.
+
+<br clear="right"/>
 
 <img src="https://skillicons.dev/icons?i=react,nextjs,ts,js,html,css,tailwind,redux,materialui,bootstrap&perline=10" alt="React, Next.js, TypeScript, JavaScript, HTML, CSS, Tailwind, Redux, Material UI, Bootstrap"/><br/>
 <img src="https://skillicons.dev/icons?i=git,github,docker,postman,vscode,gcp,cloudflare,python&perline=10" alt="Git, GitHub, Docker, Postman, VS Code, Google Cloud, Cloudflare, Python"/>
@@ -51,19 +57,25 @@ I build for the web with React, Next.js and TypeScript, and I care most about th
 
 <br/>
 
+<img align="right" width="170" src="assets/ride.svg" alt="A rider on a motorcycle at dusk, the road rolling by"/>
+
 <img src="https://img.shields.io/badge/18%3A20-road-9C3D54?style=for-the-badge&labelColor=1F1A17" alt="18:20 · road"/>
 
 ### Then the road
 
 Laptop shut, helmet on, no particular destination. A few hours of changing scenery untangles more than any debugger, and some of my best fixes have turned up at about 60 km/h, nowhere near a keyboard.
 
-<br/>
+<br clear="right"/>
+
+<img align="right" width="170" src="assets/write.svg" alt="An open notebook under the moon, a pen writing"/>
 
 <img src="https://img.shields.io/badge/23%3A50-words-2E2A4F?style=for-the-badge&labelColor=1F1A17" alt="23:50 · words"/>
 
 ### Whatever's left, I write
 
 Poems, half-thoughts, letters to no one in particular. The house goes quiet, the chai goes cold, and the words finally show up.
+
+<br clear="right"/>
 
 > *Daylight gets the commits.*<br/>
 > *Dusk gets the miles.*<br/>
@@ -82,4 +94,4 @@ Building something interesting, or just want to talk frontend, AI, writing or bi
 
 </div>
 
-<img src="https://capsule-render.vercel.app/api?type=rect&height=10&color=0:9C3D54,100:2E2A4F" alt="" width="100%"/>
+<img src="assets/road.svg" alt="A rider crossing the page" width="100%"/>
