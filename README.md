@@ -1,38 +1,26 @@
-\<!-- ═══════════════════════════════════════════════════════ -->
+&#x20;\<div align="center">
 
-\<!--                  PROFILE HEADER                       -->
-
-\<!-- ═══════════════════════════════════════════════════════ -->
-
-\<div align="center">
-
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090014,30:1c1040,70:4c1d95,100:7c3aed&height=230&section=header&text=Abhishek%20Kumar&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Engineer%20%7C%20Creative%20Developer%20%7C%20AI%20Explorer&descAlignY=58&descSize=16&animation=fadeIn](https://capsule-render.vercel.app/api?type=waving\&color=0:090014,30:1c1040,70:4c1d95,100:7c3aed\&height=230\&section=header\&text=Abhishek%20Kumar\&fontSize=48\&fontColor=ffffff\&fontAlignY=38\&desc=Frontend%20Engineer%20%7C%20Creative%20Developer%20%7C%20AI%20Explorer\&descAlignY=58\&descSize=16\&animation=fadeIn)" width="100%"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:090014,30:1c1040,70:4c1d95,100:7c3aed&height=230&section=header&text=Abhishek%20Kumar&fontSize=48&fontColor=ffffff&fontAlignY=38&desc=Frontend%20Engineer%20%7C%20Creative%20Developer%20%7C%20AI%20Explorer&descAlignY=58&descSize=16](https://capsule-render.vercel.app/api?type=waving\&color=0:090014,30:1c1040,70:4c1d95,100:7c3aed\&height=230\&section=header\&text=Abhishek%20Kumar\&fontSize=48\&fontColor=ffffff\&fontAlignY=38\&desc=Frontend%20Engineer%20%7C%20Creative%20Developer%20%7C%20AI%20Explorer\&descAlignY=58\&descSize=16)" width="100%" alt="Abhishek Kumar - Frontend Developer"/>
 
 \<br/>
 
 \<a href="[https://console-log-abhishek.netlify.app/](https://console-log-abhishek.netlify.app/)">
-\<img src="[https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/PORTFOLIO-8B5CF6?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Portfolio"/>
 \</a>
 \<a href="[https://www.linkedin.com/in/abhishek-kumar-vishwakarma-586b67143/](https://www.linkedin.com/in/abhishek-kumar-vishwakarma-586b67143/)">
-\<img src="[https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
 \</a>
 \<a href="[https://github.com/Vishwakarma-Abhishek-Kumar](https://github.com/Vishwakarma-Abhishek-Kumar)">
-\<img src="[https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)"/>
+\<img src="[https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-Follow-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
 \</a>
 
 \<br/>\<br/>
 
-\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+experiences%2C+not+just+websites.;Turning+ideas+into+interactive+realities.;Exploring+the+intersection+of+Frontend+%26+AI.;Always+learning.+Always+creating](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=18\&duration=3000\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=650\&lines=Building+experiences%2C+not+just+websites.;Turning+ideas+into+interactive+realities.;Exploring+the+intersection+of+Frontend+%26+AI.;Always+learning.+Always+creating)." />
+\<img src="[https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=500&size=18&duration=3000&pause=1000&color=A78BFA&center=true&vCenter=true&width=650&lines=Building+experiences%2C+not+just+websites.;Turning+ideas+into+interactive+realities.;Exploring+the+intersection+of+Frontend+%26+AI.;Always+learning.+Always+creating](https://readme-typing-svg.demolab.com?font=JetBrains+Mono\&weight=500\&size=18\&duration=3000\&pause=1000\&color=A78BFA\&center=true\&vCenter=true\&width=650\&lines=Building+experiences%2C+not+just+websites.;Turning+ideas+into+interactive+realities.;Exploring+the+intersection+of+Frontend+%26+AI.;Always+learning.+Always+creating)." alt="Typing introduction"/>
 
 \</div>
 
 ---
-
-\<!-- ═══════════════════════════════════════════════════════ -->
-
-\<!--                    ABOUT ME                            -->
-
-\<!-- ═══════════════════════════════════════════════════════ -->
 
 ## ✦ About Me
 
@@ -53,8 +41,6 @@ Beyond writing code, I'm someone who finds inspiration in words, music, journeys
 - 🌱 Continuously learning, experimenting, and evolving.
 - ☕ Tea enthusiast, writer by heart, and motorcycle lover.
 
-\<br/>
-
 \<div align="center">
 
 **"Code is my language. Creativity is my expression."**
@@ -72,7 +58,7 @@ Beyond writing code, I'm someone who finds inspiration in words, music, journeys
 ### ⚛️ Frontend Engineering
 
 - React.js & Next.js applications
-- Modern JavaScript & TypeScript
+- JavaScript & TypeScript
 - Responsive web development
 - Reusable component architecture
 - State management
@@ -103,31 +89,29 @@ Beyond writing code, I'm someone who finds inspiration in words, music, journeys
 ### Frontend Development
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css](https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css)" />
+\<img src="[https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css](https://skillicons.dev/icons?i=react,nextjs,js,ts,html,css)" alt="Frontend technologies"/>
 \</p>
 
 ### Styling & UI Libraries
 
-\<p>
-\<img src="[https://skillicons.dev/icons?i=tailwind,bootstrap,materialui](https://skillicons.dev/icons?i=tailwind,bootstrap,materialui)" />
-\</p>
+\<p> \<img src="[https://skillicons.dev/icons?i=tailwind,bootstrap,materialui](https://skillicons.dev/icons?i=tailwind,bootstrap,materialui)" alt="Styling technologies"/> \</p>
 
 ### State Management
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=redux](https://skillicons.dev/icons?i=redux)" />
+\<img src="[https://skillicons.dev/icons?i=redux](https://skillicons.dev/icons?i=redux)" alt="Redux"/>
 \</p>
 
-### Development Tools & Platforms
+### Development Tools
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=git,github,docker,postman,vscode](https://skillicons.dev/icons?i=git,github,docker,postman,vscode)" />
+\<img src="[https://skillicons.dev/icons?i=git,github,docker,postman,vscode](https://skillicons.dev/icons?i=git,github,docker,postman,vscode)" alt="Development tools"/>
 \</p>
 
 ### Cloud & Programming
 
 \<p>
-\<img src="[https://skillicons.dev/icons?i=gcp,cloudflare,python](https://skillicons.dev/icons?i=gcp,cloudflare,python)" />
+\<img src="[https://skillicons.dev/icons?i=gcp,cloudflare,python](https://skillicons.dev/icons?i=gcp,cloudflare,python)" alt="Cloud and programming"/>
 \</p>
 
 ---
@@ -143,7 +127,7 @@ Contributed to a production-level communication platform designed to bring digit
 - Developed frontend experiences using Next.js.
 - Worked on bulk communication workflows.
 - Contributed to identity verification and compliance-related experiences.
-- Collaborated on features for a real-world enterprise platform.
+- Collaborated on features for an enterprise platform.
 
 ### 02. Dhun — Choose Your Vibe
 
@@ -156,6 +140,8 @@ A personal project exploring creative web development and immersive digital expe
 - Deployed using Cloudflare Workers.
 - Focused on a distinctive user experience.
 
+[Explore Dhun](https://dhun.dhun-vibe.workers.dev/)
+
 ### 03. Drinkit — Beverage Commerce
 
 **A Beverage-First Quick Commerce Concept**
@@ -167,11 +153,11 @@ An online shopping experience inspired by modern quick-commerce platforms, exclu
 - Interactive product browsing.
 - User-friendly shopping experience.
 
-\<br/>
-
 \<div align="center">
 
-\<a href="[https://console-log-abhishek.netlify.app/](https://console-log-abhishek.netlify.app/)"> \<img src="[https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-Visit%20Projects-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-Visit%20Projects-8B5CF6?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/> \</a>
+\<a href="[https://console-log-abhishek.netlify.app/](https://console-log-abhishek.netlify.app/)">
+\<img src="[https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-Visit%20Projects-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/EXPLORE%20MY%20PORTFOLIO-Visit%20Projects-8B5CF6?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Explore portfolio"/>
+\</a>
 
 \</div>
 
@@ -207,13 +193,13 @@ My next chapter is about combining frontend engineering with the possibilities o
 
 \<div align="center">
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Vishwakarma-Abhishek-Kumar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Vishwakarma-Abhishek-Kumar\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA\&icon_color=8B5CF6\&text_color=C9D1D9\&rank_icon=github)" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api?username=Vishwakarma-Abhishek-Kumar&show_icons=true&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&icon_color=8B5CF6&text_color=C9D1D9&rank_icon=github](https://github-readme-stats.vercel.app/api?username=Vishwakarma-Abhishek-Kumar\&show_icons=true\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA\&icon_color=8B5CF6\&text_color=C9D1D9\&rank_icon=github)" alt="GitHub statistics"/>
 
-\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Vishwakarma-Abhishek-Kumar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=Vishwakarma-Abhishek-Kumar\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA\&text_color=C9D1D9)" />
+\<img width="49%" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=Vishwakarma-Abhishek-Kumar&layout=compact&theme=tokyonight&hide_border=true&bg_color=0D1117&title_color=A78BFA&text_color=C9D1D9](https://github-readme-stats.vercel.app/api/top-langs/?username=Vishwakarma-Abhishek-Kumar\&layout=compact\&theme=tokyonight\&hide_border=true\&bg_color=0D1117\&title_color=A78BFA\&text_color=C9D1D9)" alt="Most used languages"/>
 
 \<br/>\<br/>
 
-\<img width="75%" src="[https://streak-stats.demolab.com?user=Vishwakarma-Abhishek-Kumar&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA](https://streak-stats.demolab.com?user=Vishwakarma-Abhishek-Kumar\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=A78BFA\&fire=8B5CF6\&currStreakLabel=A78BFA)"/>
+\<img width="75%" src="[https://streak-stats.demolab.com?user=Vishwakarma-Abhishek-Kumar&theme=tokyonight&hide_border=true&background=0D1117&ring=A78BFA&fire=8B5CF6&currStreakLabel=A78BFA](https://streak-stats.demolab.com?user=Vishwakarma-Abhishek-Kumar\&theme=tokyonight\&hide_border=true\&background=0D1117\&ring=A78BFA\&fire=8B5CF6\&currStreakLabel=A78BFA)" alt="GitHub contribution streak"/>
 
 \</div>
 
@@ -239,7 +225,15 @@ I'm always interested in connecting with creative developers, exploring new idea
 
 \<div align="center">
 
-\<a href="[https://console-log-abhishek.netlify.app/](https://console-log-abhishek.netlify.app/)"> \<img src="[https://img.shields.io/badge/WEBSITE-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/WEBSITE-8B5CF6?style=for-the-badge\&logo=googlechrome\&logoColor=white)"/> \</a> \<a href="[https://www.linkedin.com/in/abhishek-kumar-vishwakarma-586b67143/](https://www.linkedin.com/in/abhishek-kumar-vishwakarma-586b67143/)"> \<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)"/> \</a> \<a href="[https://github.com/Vishwakarma-Abhishek-Kumar](https://github.com/Vishwakarma-Abhishek-Kumar)"> \<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)"/> \</a>
+\<a href="[https://console-log-abhishek.netlify.app/](https://console-log-abhishek.netlify.app/)">
+\<img src="[https://img.shields.io/badge/WEBSITE-8B5CF6?style=for-the-badge&logo=googlechrome&logoColor=white](https://img.shields.io/badge/WEBSITE-8B5CF6?style=for-the-badge\&logo=googlechrome\&logoColor=white)" alt="Website"/>
+\</a>
+\<a href="[https://www.linkedin.com/in/abhishek-kumar-vishwakarma-586b67143/](https://www.linkedin.com/in/abhishek-kumar-vishwakarma-586b67143/)">
+\<img src="[https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white](https://img.shields.io/badge/LINKEDIN-0A66C2?style=for-the-badge\&logo=linkedin\&logoColor=white)" alt="LinkedIn"/>
+\</a>
+\<a href="[https://github.com/Vishwakarma-Abhishek-Kumar](https://github.com/Vishwakarma-Abhishek-Kumar)">
+\<img src="[https://img.shields.io/badge/GITHUB-181717?style=for-the-badge&logo=github&logoColor=white](https://img.shields.io/badge/GITHUB-181717?style=for-the-badge\&logo=github\&logoColor=white)" alt="GitHub"/>
+\</a>
 
 \<br/>\<br/>
 
@@ -247,6 +241,6 @@ I'm always interested in connecting with creative developers, exploring new idea
 
 *Thanks for visiting my little corner of GitHub.*
 
-\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:4c1d95,100:090014&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:7c3aed,50:4c1d95,100:090014\&height=130\&section=footer)" width="100%"/>
+\<img src="[https://capsule-render.vercel.app/api?type=waving&color=0:7c3aed,50:4c1d95,100:090014&height=130&section=footer](https://capsule-render.vercel.app/api?type=waving\&color=0:7c3aed,50:4c1d95,100:090014\&height=130\&section=footer)" width="100%" alt="Purple footer"/>
 
 \</div>
